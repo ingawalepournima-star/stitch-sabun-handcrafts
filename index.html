@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sabun Handcrafts - Artisanal Soaps</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ea2a33",
+                        "background-light": "#fcf8f8",
+                        "background-dark": "#211111",
+                        "text-light": "#1b0e0e",
+                        "text-dark": "#f0e4e4",
+                        "accent-light": "#f3e7e8",
+                        "accent-dark": "#3a2a2a",
+                        "secondary-text-light": "#994d51",
+                        "secondary-text-dark": "#d19a9d",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "Noto Sans", "sans-serif"],
+                        "body": ["Spline Sans", "Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Spline Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark transition-colors duration-300">
+<!-- Top Navigation Bar -->
+<nav class="sticky top-0 z-50 w-full bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm border-b border-accent-light dark:border-accent-dark">
+<div class="max-w-[1280px] mx-auto px-4 md:px-8">
+<div class="flex h-16 items-center justify-between">
+<!-- Logo & Brand -->
+<div class="flex items-center gap-2 cursor-pointer">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">soap</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-text-light dark:text-text-dark">Sabun Handcrafts</h2>
+</div>
+<!-- Desktop Navigation Links -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Shop</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">About</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Blog</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-4">
+<!-- Search (Hidden on Mobile) -->
+<div class="hidden sm:flex items-center bg-accent-light dark:bg-accent-dark rounded-full px-3 py-1.5 w-64">
+<span class="material-symbols-outlined text-secondary-text-light dark:text-secondary-text-dark text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full text-text-light dark:text-text-dark placeholder-secondary-text-light dark:placeholder-secondary-text-dark" placeholder="Search soaps..." type="text"/>
+</div>
+<button class="relative p-2 hover:bg-accent-light dark:hover:bg-accent-dark rounded-full transition-colors">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute top-1 right-1 flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+</button>
+<button class="p-2 hover:bg-accent-light dark:hover:bg-accent-dark rounded-full transition-colors">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+<!-- Mobile Menu Button -->
+<button class="md:hidden p-2 hover:bg-accent-light dark:hover:bg-accent-dark rounded-full transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative w-full overflow-hidden">
+<div class="max-w-[1280px] mx-auto px-4 md:px-8 py-12 md:py-20 lg:py-24">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<!-- Text Content -->
+<div class="flex flex-col gap-6 order-2 lg:order-1">
+<div class="flex flex-col gap-4">
+<span class="text-primary font-semibold tracking-wider text-sm uppercase">100% Organic &amp; Handmade</span>
+<h1 class="text-4xl md:text-5xl lg:text-6xl font-display font-bold leading-[1.1] text-text-light dark:text-text-dark">
+                            Nature’s Touch in <br/><span class="text-primary">Every Bar</span>
+</h1>
+<p class="text-lg text-secondary-text-light dark:text-secondary-text-dark max-w-lg leading-relaxed">
+                            Small-batch, artisanal soaps crafted with organic ingredients for a luxurious daily ritual. Gentle on your skin, kind to the planet.
+                        </p>
+</div>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-3.5 rounded-lg font-bold text-sm tracking-wide transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5">
+                            Shop Collection
+                        </button>
+<button class="bg-transparent border border-accent-dark dark:border-accent-light text-text-light dark:text-text-dark hover:bg-accent-light dark:hover:bg-accent-dark px-8 py-3.5 rounded-lg font-bold text-sm tracking-wide transition-all">
+                            Our Story
+                        </button>
+</div>
+<!-- Social Proof -->
+<div class="flex items-center gap-4 pt-6">
+<div class="flex -space-x-3">
+<img alt="Smiling customer portrait" class="w-10 h-10 rounded-full border-2 border-white dark:border-background-dark object-cover" data-alt="Smiling customer portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2C9xS0otNHn_Vt8H05mu3RD6uPR1DTWVRbVzsZoKJikRQ0LEw-T2FuTGrKZiWDF2QuzFwRE7B9mX8sqzB6YIsg5Uk_Kw82i7lY65xgGIVuXXFco9DLxGf8dafuiryUXdlSiBQrL1Ap5W29UF69RRlnz8T734-iuZvJUsKIaE6Cb060mNIyadjt1ChpAS5klJFp3wDVK1YKyQdu_0XIbuBd0ThzMufq0cudoXYU1sB12_f8N_zf3U2TQaAmrnIVqcfug8QH-M0XO8"/>
+<img alt="Male customer portrait" class="w-10 h-10 rounded-full border-2 border-white dark:border-background-dark object-cover" data-alt="Male customer portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApteEXAvXazlUEAztYUHKebjWNHM2feFblspYQh6-9gUn6WRyMlrEFfLT339ldNPjH56CNbauFC4FPcDA9rs_FOhqzuX3bZSv818EQOaDsgBn4vjXXffGjEoPu4Xl7Uwz5wwC8v1rQj9KaGYTyi6gNfK4Yhoyr2H_pJEeEF8-hifAnAmU2OZ6ohSkzyi-j4UDTE3kuk-B340ZcjO6TXu_ut0sjpDGH_etRhlt-7TFEZC-NNUAu3gTERwnOZ8fbJvrnTi-OWWJNjEk"/>
+<img alt="Female customer portrait" class="w-10 h-10 rounded-full border-2 border-white dark:border-background-dark object-cover" data-alt="Female customer portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjzEWbfljIfXGVzXqx5yFjwEGxVo7noEBG3sVaaVsIDNMMicg9XDSZ1pcsql22X5LlD-4njYnkuXYx4Bq2lIS_-_L1IdHRXbY0K0EqmFzh45K6N_AjVdcOhL_5p4QjH51rwVSb_jdwkAOt_Sz9lTJ2NCsnRW5apP7eSPgQsph_jukoopBMnqSWPHZ1j6W0DY3hdKx8Q2LhEwSSbLcCRNSPkf3thLBq66M6LwLpWrdbrsjPk2Fzt2l1HHoPl6kZ7IsTBq3ngJJpkC0"/>
+</div>
+<div class="flex flex-col">
+<div class="flex text-yellow-500 text-sm">
+<span class="material-symbols-outlined text-[16px] fill-current">star</span>
+<span class="material-symbols-outlined text-[16px] fill-current">star</span>
+<span class="material-symbols-outlined text-[16px] fill-current">star</span>
+<span class="material-symbols-outlined text-[16px] fill-current">star</span>
+<span class="material-symbols-outlined text-[16px] fill-current">star</span>
+</div>
+<span class="text-xs font-medium text-secondary-text-light dark:text-secondary-text-dark">Loved by 1,000+ customers</span>
+</div>
+</div>
+</div>
+<!-- Hero Image -->
+<div class="relative order-1 lg:order-2">
+<div class="absolute inset-0 bg-primary/5 rounded-2xl transform rotate-3"></div>
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent z-10"></div>
+<img alt="Stack of handmade soaps with natural textures" class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700" data-alt="Stack of handmade soaps with natural textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuy0Fokk2t0pdqYQbZYqYsPZjhc9OlS-9lpNduW2wwciPSbQsDtc0WTzCnJgUfO69tAOFipLK3eUIA--WhnHZM7hcSTZFIza0-in-JikgXVx08lRPzom_ladx4A2sO3QVlNI13X0IR9dzajcVNX1vwFQn6DiJx6Nk4ks_5-Fgg-JQXl7hGP0J7tOxtIKKD7LR_9wD2606wenbaIyRvtWmcMBWBR78RCp9r-D-ujeEBZeiuHf3nTsnBd2y0oDjSWfvDyV5vaIHG-30"/>
+</div>
+<!-- Floating Badge -->
+<div class="absolute -bottom-6 -left-6 bg-white dark:bg-accent-dark p-4 rounded-xl shadow-lg z-20 hidden md:block animate-bounce" style="animation-duration: 3s;">
+<div class="flex items-center gap-3">
+<div class="bg-green-100 p-2 rounded-full text-green-600">
+<span class="material-symbols-outlined">eco</span>
+</div>
+<div>
+<p class="text-xs text-secondary-text-light dark:text-secondary-text-dark font-medium">Ingredients</p>
+<p class="text-sm font-bold text-text-light dark:text-text-dark">100% Natural</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Features Section -->
+<section class="py-12 bg-white dark:bg-[#2a1a1a]">
+<div class="max-w-[1280px] mx-auto px-4 md:px-8">
+<div class="text-center mb-12">
+<span class="text-primary font-bold tracking-widest text-xs uppercase mb-2 block">Why Choose Sabun?</span>
+<h2 class="text-3xl font-bold text-text-light dark:text-text-dark">The Sabun Difference</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Feature 1 -->
+<div class="group p-6 rounded-2xl bg-background-light dark:bg-background-dark border border-accent-light dark:border-accent-dark hover:border-primary/30 transition-all hover:shadow-lg">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">spa</span>
+</div>
+<h3 class="text-xl font-bold mb-2 text-text-light dark:text-text-dark">Organic Ingredients</h3>
+<p class="text-secondary-text-light dark:text-secondary-text-dark leading-relaxed">
+                        Sourced directly from certified organic farms, ensuring no harmful chemicals touch your skin.
+                    </p>
+</div>
+<!-- Feature 2 -->
+<div class="group p-6 rounded-2xl bg-background-light dark:bg-background-dark border border-accent-light dark:border-accent-dark hover:border-primary/30 transition-all hover:shadow-lg">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">pets</span>
+</div>
+<h3 class="text-xl font-bold mb-2 text-text-light dark:text-text-dark">Cruelty-Free</h3>
+<p class="text-secondary-text-light dark:text-secondary-text-dark leading-relaxed">
+                        We never test on animals. Our commitment to ethical beauty means kindness to all creatures.
+                    </p>
+</div>
+<!-- Feature 3 -->
+<div class="group p-6 rounded-2xl bg-background-light dark:bg-background-dark border border-accent-light dark:border-accent-dark hover:border-primary/30 transition-all hover:shadow-lg">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">pan_tool</span>
+</div>
+<h3 class="text-xl font-bold mb-2 text-text-light dark:text-text-dark">Handmade with Love</h3>
+<p class="text-secondary-text-light dark:text-secondary-text-dark leading-relaxed">
+                        Crafted in small batches using traditional cold-process methods to preserve natural glycerin.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Best Sellers Section -->
+<section class="py-16 md:py-24">
+<div class="max-w-[1280px] mx-auto px-4 md:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+<div>
+<h2 class="text-3xl md:text-4xl font-bold text-text-light dark:text-text-dark mb-2">Best Sellers</h2>
+<p class="text-secondary-text-light dark:text-secondary-text-dark">Our most loved soaps, crafted for every skin type.</p>
+</div>
+<a class="group flex items-center gap-1 text-primary font-bold hover:gap-2 transition-all" href="#">
+                    View All Products 
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Product Card 1 -->
+<div class="group flex flex-col bg-white dark:bg-accent-dark rounded-xl overflow-hidden border border-accent-light dark:border-accent-dark hover:shadow-lg transition-all">
+<div class="relative aspect-square overflow-hidden bg-gray-100 dark:bg-gray-800">
+<img alt="Lavender soap bar with dried flowers" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Lavender soap bar with dried flowers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpLMyXwegyT2wGo1_oPAaQh0qwtFcZ61g_mGd-ByWOr6-zCRvRfBEDO5-Ofb3GaqNp5s-hk6oGK5X6fxC_cFWPQAuLk12uveBjK_jVGpaoGPq7h2JhxcA8bcBPwWNZ6beLL39jACZlPNdLnfB0UrYiL6oSiplK0EScGgZBS5dP5qrB4h3lD4TPXqvWFOqxuSBiQha8-YQwIk81WWLhO8yjHyr_OnTZ5eZAS-gXZF6svZRDtevT_DIfNuwd4da0QS-z_1usXd6ko9s"/>
+<div class="absolute top-3 right-3 bg-white dark:bg-background-dark p-1.5 rounded-full shadow-sm opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer text-primary hover:bg-primary hover:text-white">
+<span class="material-symbols-outlined text-[20px] block">favorite</span>
+</div>
+<div class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2 py-1 rounded">Bestseller</div>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<h3 class="text-lg font-bold text-text-light dark:text-text-dark mb-1">Lavender Mist</h3>
+<div class="flex items-center gap-1 mb-3">
+<span class="material-symbols-outlined text-yellow-400 text-[16px] fill-current">star</span>
+<span class="text-xs text-secondary-text-light dark:text-secondary-text-dark">4.9 (120 reviews)</span>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-lg font-bold text-primary">$12.00</span>
+<button class="w-8 h-8 rounded-full bg-accent-light dark:bg-background-dark flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group flex flex-col bg-white dark:bg-accent-dark rounded-xl overflow-hidden border border-accent-light dark:border-accent-dark hover:shadow-lg transition-all">
+<div class="relative aspect-square overflow-hidden bg-gray-100 dark:bg-gray-800">
+<img alt="Oatmeal soap bar with texture" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Oatmeal soap bar with texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGd8hrCYIsdFF09K71EFnmFFVyB-yTbvO5HM9L4UXF42uN9jqj8wEb5_rpr1wm00AWhCoeqMxZYEgyQrDMqwgeKQ95GL__POCockrNvf_WMbmrd7ZBa7LRBWCOHFRw2OJ8seu_JIRA_B_aaOPVm4goHpghwGGKhP2OL6TIu7jCFDU2zAG93lVSmKj1G0NEx8uybrVPJiJcnbdJ6GHpDilxRu4Z7NfVPJLYbJvjK8Wmenb6cIDWW7jjmcoduUUMb4KP7de8K7qlTq8"/>
+<div class="absolute top-3 right-3 bg-white dark:bg-background-dark p-1.5 rounded-full shadow-sm opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer text-primary hover:bg-primary hover:text-white">
+<span class="material-symbols-outlined text-[20px] block">favorite</span>
+</div>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<h3 class="text-lg font-bold text-text-light dark:text-text-dark mb-1">Oatmeal Scrub</h3>
+<div class="flex items-center gap-1 mb-3">
+<span class="material-symbols-outlined text-yellow-400 text-[16px] fill-current">star</span>
+<span class="text-xs text-secondary-text-light dark:text-secondary-text-dark">4.8 (85 reviews)</span>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-lg font-bold text-primary">$10.00</span>
+<button class="w-8 h-8 rounded-full bg-accent-light dark:bg-background-dark flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group flex flex-col bg-white dark:bg-accent-dark rounded-xl overflow-hidden border border-accent-light dark:border-accent-dark hover:shadow-lg transition-all">
+<div class="relative aspect-square overflow-hidden bg-gray-100 dark:bg-gray-800">
+<img alt="Black charcoal detox soap" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Black charcoal detox soap" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAelTaQno_EciyOP8i6HfQV1CwHyTt7aS_xqALBEWliE8dIi2l9TptCnavJzsYjl9peJgFO5GxTeg-hCu25ahMsVl2VmbRAX-1Os1WJoLnFmB8QXpkKVduR1xz-nrGPgNDqVkYpcveYmfTCYP8nsgNX-D-rU2O5P9wxD9qv2UcfPUzp18paypozbdFxx4KaEEeE4FH0zSKagCzrk724c3viH6YMKMFe3yeBnsQAsTGc01YApsF0RGKIsd3Nrub722YB1SHTxqR3Brc"/>
+<div class="absolute top-3 right-3 bg-white dark:bg-background-dark p-1.5 rounded-full shadow-sm opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer text-primary hover:bg-primary hover:text-white">
+<span class="material-symbols-outlined text-[20px] block">favorite</span>
+</div>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<h3 class="text-lg font-bold text-text-light dark:text-text-dark mb-1">Charcoal Detox</h3>
+<div class="flex items-center gap-1 mb-3">
+<span class="material-symbols-outlined text-yellow-400 text-[16px] fill-current">star</span>
+<span class="text-xs text-secondary-text-light dark:text-secondary-text-dark">4.7 (92 reviews)</span>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-lg font-bold text-primary">$14.00</span>
+<button class="w-8 h-8 rounded-full bg-accent-light dark:bg-background-dark flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group flex flex-col bg-white dark:bg-accent-dark rounded-xl overflow-hidden border border-accent-light dark:border-accent-dark hover:shadow-lg transition-all">
+<div class="relative aspect-square overflow-hidden bg-gray-100 dark:bg-gray-800">
+<img alt="Pink rose scented soap" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Pink rose scented soap" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuJZuJqu4Mg_8yWrCDGWJhiDhkVC-WGfwDBPYXBNZnhyevFjC1_iZsXXQEkpzpd9k8nkTEdAi8bHxflDVjZInrROysQVP6-TLipcA3M0NKu7fyZDnH2pL1l9uxPHbb57AOozskgxrgBC4clHibcMiVv_YpTRod15LEJidGA2nz6vEWDmgYUxzYChpoavXO0Myx8ImCDwzxR_M55KBCU9d8FreagYtcuwyVnl8O3-_wf4SI96K6Eo4LXjF1_Of6ZGJsTp-RrYhNosY"/>
+<div class="absolute top-3 right-3 bg-white dark:bg-background-dark p-1.5 rounded-full shadow-sm opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer text-primary hover:bg-primary hover:text-white">
+<span class="material-symbols-outlined text-[20px] block">favorite</span>
+</div>
+<div class="absolute top-3 left-3 bg-secondary-text-light text-white text-xs font-bold px-2 py-1 rounded">New</div>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<h3 class="text-lg font-bold text-text-light dark:text-text-dark mb-1">Rose Garden</h3>
+<div class="flex items-center gap-1 mb-3">
+<span class="material-symbols-outlined text-yellow-400 text-[16px] fill-current">star</span>
+<span class="text-xs text-secondary-text-light dark:text-secondary-text-dark">5.0 (24 reviews)</span>
+</div>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-lg font-bold text-primary">$12.00</span>
+<button class="w-8 h-8 rounded-full bg-accent-light dark:bg-background-dark flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonial Section -->
+<section class="py-16 bg-accent-light/50 dark:bg-[#2a1a1a]/50">
+<div class="max-w-[1280px] mx-auto px-4 md:px-8">
+<div class="max-w-4xl mx-auto text-center">
+<span class="material-symbols-outlined text-5xl text-primary/20 mb-6">format_quote</span>
+<h3 class="text-2xl md:text-4xl font-display font-medium leading-tight text-text-light dark:text-text-dark mb-8">
+                    "The most moisturizing soap I've ever used. The scents are natural and not overpowering, and my skin feels amazing after every shower. Truly a spa experience at home."
+                </h3>
+<div class="flex flex-col items-center gap-2">
+<img alt="Portrait of Sarah J." class="w-16 h-16 rounded-full object-cover border-2 border-white dark:border-accent-dark shadow-md" data-alt="Portrait of Sarah J." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwfgLmFWMZgv5t5mjabni5ftYhd0Op0BUk3QOx9Asi98m7F9CvqyZvjH_K5q_HMx2PfcOhSI-N6w9HEZpBvcm8qI-0-seQ7lV04CfhfeT2oPSZ8AMzsqx9MPnwfoNDV7TmOoTR0IK8yYPRZJOmOIwZpXhSfeHPnmZl8dSM1KkRyr8cDx0t_eFdUefPHjMYrX9cJhZTQh7ceaxDA-8KyVk80Id1P_6Upen7T27jODroHQVGMSTah9394_UVilaToYVXqVTRZOtKV5k"/>
+<div>
+<p class="font-bold text-text-light dark:text-text-dark">Sarah Jenkins</p>
+<p class="text-sm text-secondary-text-light dark:text-secondary-text-dark">Verified Buyer</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About / Story Section -->
+<section class="py-16 md:py-24">
+<div class="max-w-[1280px] mx-auto px-4 md:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="relative rounded-2xl overflow-hidden aspect-[4/3] md:aspect-auto md:h-[500px]">
+<img alt="Artisan cutting soap by hand" class="w-full h-full object-cover" data-alt="Artisan cutting soap by hand" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7HAj4jAuKzpPcBdFBTk16_xrTE-bB4YECzDqTkb6QpNBgIY3QyEPTDikp9mlg6eeMhNJ1PNm5tMC9HkhnpCodasHf0EeyRCEK8nRWPUHcV2BsPHKIU_mlz9RhWwiW7zyBQPi3lCM2LEf7mPQ2WKQJiiPUTAQCGFi4nTJeELo6-kq928VZ8Ve5o7ZL8CKVKEvJ2ZX24JHjzfeOkH2gbHsHOgDYjl-2sW1rNl5Ov3y8AKn-HEo0_nZP8Pq-yCM-iix-aAk_zSSNN1k"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<div class="flex flex-col gap-6">
+<span class="text-primary font-bold tracking-widest text-xs uppercase">Our Story</span>
+<h2 class="text-3xl md:text-4xl font-bold text-text-light dark:text-text-dark">The Art of Sabun</h2>
+<div class="space-y-4 text-secondary-text-light dark:text-secondary-text-dark text-lg leading-relaxed">
+<p>
+                            Sabun began with a simple belief: what you put on your body matters just as much as what you put in it. Frustrated by harsh chemicals in commercial soaps, we started crafting our own bars in our small kitchen.
+                        </p>
+<p>
+                            Today, we stay true to our roots. Every bar is cold-processed, a traditional method that takes 4-6 weeks to cure but preserves the natural benefits of our premium oils and butters. No shortcuts, just pure, honest soap.
+                        </p>
+</div>
+<div class="pt-4">
+<a class="inline-flex items-center gap-2 font-bold text-primary border-b-2 border-primary/20 hover:border-primary pb-1 transition-all" href="#">
+                            Read Our Full Story
+                            <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="py-16 bg-white dark:bg-[#2a1a1a] border-y border-accent-light dark:border-accent-dark">
+<div class="max-w-[1280px] mx-auto px-4 md:px-8">
+<div class="bg-primary/5 rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="max-w-lg">
+<h3 class="text-2xl font-bold text-text-light dark:text-text-dark mb-2">Join the Sabun Family</h3>
+<p class="text-secondary-text-light dark:text-secondary-text-dark">Subscribe for exclusive offers, new product drops, and skincare tips. Plus, get 10% off your first order.</p>
+</div>
+<div class="w-full md:w-auto flex-1 max-w-md">
+<form class="flex flex-col sm:flex-row gap-3">
+<input class="flex-1 bg-white dark:bg-background-dark border border-accent-light dark:border-accent-dark rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="Enter your email" type="email"/>
+<button class="bg-primary text-white font-bold px-6 py-3 rounded-lg hover:bg-primary/90 transition-colors shadow-md" type="button">
+                            Subscribe
+                        </button>
+</form>
+<p class="text-xs text-secondary-text-light dark:text-secondary-text-dark mt-3 pl-1">
+                        We respect your privacy. Unsubscribe at any time.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-background-light dark:bg-background-dark pt-16 pb-8">
+<div class="max-w-[1280px] mx-auto px-4 md:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+<!-- Brand Column -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">soap</span>
+<h2 class="text-xl font-bold text-text-light dark:text-text-dark">Sabun</h2>
+</div>
+<p class="text-sm text-secondary-text-light dark:text-secondary-text-dark leading-relaxed">
+                        Handcrafted artisanal soaps made with organic ingredients and love. Bringing nature's luxury to your daily routine.
+                    </p>
+<div class="flex gap-4 mt-2">
+<a class="w-8 h-8 rounded-full bg-accent-light dark:bg-accent-dark flex items-center justify-center text-text-light dark:text-text-dark hover:bg-primary hover:text-white transition-colors" href="#">
+<!-- Placeholder for social icon -->
+<span class="text-xs font-bold">IG</span>
+</a>
+<a class="w-8 h-8 rounded-full bg-accent-light dark:bg-accent-dark flex items-center justify-center text-text-light dark:text-text-dark hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="text-xs font-bold">FB</span>
+</a>
+<a class="w-8 h-8 rounded-full bg-accent-light dark:bg-accent-dark flex items-center justify-center text-text-light dark:text-text-dark hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="text-xs font-bold">PI</span>
+</a>
+</div>
+</div>
+<!-- Link Column 1 -->
+<div>
+<h4 class="font-bold text-text-light dark:text-text-dark mb-4">Shop</h4>
+<ul class="space-y-2 text-sm text-secondary-text-light dark:text-secondary-text-dark">
+<li><a class="hover:text-primary transition-colors" href="#">All Soaps</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Best Sellers</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Gift Sets</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Accessories</a></li>
+</ul>
+</div>
+<!-- Link Column 2 -->
+<div>
+<h4 class="font-bold text-text-light dark:text-text-dark mb-4">Company</h4>
+<ul class="space-y-2 text-sm text-secondary-text-light dark:text-secondary-text-dark">
+<li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Sustainability</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Blog</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<!-- Link Column 3 -->
+<div>
+<h4 class="font-bold text-text-light dark:text-text-dark mb-4">Support</h4>
+<ul class="space-y-2 text-sm text-secondary-text-light dark:text-secondary-text-dark">
+<li><a class="hover:text-primary transition-colors" href="#">Shipping &amp; Returns</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">FAQ</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-accent-light dark:border-accent-dark pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-secondary-text-light dark:text-secondary-text-dark">
+<p>© 2024 Sabun Handcrafts. All rights reserved.</p>
+<div class="flex gap-6">
+<span>Designed with <span class="text-primary">♥</span> for nature.</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
